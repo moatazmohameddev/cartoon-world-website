@@ -927,7 +927,9 @@ html[lang="en"] .ticker-en{display:inline}
 }
 
 /* Windows download button and branded coming-soon dialog */
-.windows-download-btn{font-family:inherit;cursor:pointer}
+.windows-download-btn,.google-play-download-btn{font-family:inherit;cursor:pointer}
+.google-play-download-btn{display:inline-flex;align-items:center;gap:10px}
+.google-play-download-btn .google-play-icon{width:19px;height:19px;flex:0 0 19px;display:block}
 .windows-icon{width:19px;height:19px;flex:0 0 19px;display:block}
 .coming-soon-overlay{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;padding:20px;background:rgba(10,18,48,.72);backdrop-filter:blur(9px);opacity:0;visibility:hidden;transition:opacity .25s ease,visibility .25s ease}
 .coming-soon-overlay.is-open{opacity:1;visibility:visible}
@@ -947,3 +949,47 @@ body.dialog-open{overflow:hidden}
 .coming-soon-ok{position:relative;min-width:170px;padding:13px 22px;border:0;border-radius:30px;background:#ffd66b;color:#14213d;font-family:inherit;font-size:13px;font-weight:900;cursor:pointer;box-shadow:0 9px 20px rgba(243,184,47,.25);transition:transform .2s ease}
 .coming-soon-ok:hover{transform:translateY(-2px)}
 @media(max-width:680px){.coming-soon-dialog{padding:34px 22px 25px;border-radius:25px}.coming-soon-dialog p{font-size:12px}.coming-soon-brand{width:76px;height:76px}}
+
+/* Social links are shown only in the Google Play early-access dialog */
+.coming-social{display:block;position:relative;margin:19px auto 2px;}
+.coming-social>p{margin:0 auto 12px;color:#8f1748;font-family:inherit;font-size:13px;font-weight:900;line-height:1.5;}
+.coming-social-links{display:flex;align-items:center;justify-content:center;gap:13px;}
+.coming-social-links a{display:grid;place-items:center;width:43px;height:43px;border-radius:15px;color:#fff;box-shadow:0 7px 16px rgba(20,33,61,.14);transition:transform .2s ease,box-shadow .2s ease;}
+.coming-social-links a:hover{transform:translateY(-3px);box-shadow:0 10px 20px rgba(20,33,61,.2);}
+.coming-social-links svg{width:23px;height:23px;display:block;}
+.coming-social-links .social-facebook{background:#1877f2;}
+.coming-social-links .social-instagram{background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);}
+.coming-social-links .social-tiktok{background:#111;}
+
+
+/* Social links centered immediately above the footer on every screen */
+.footer-social-strip{
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:22px 18px 24px;
+  background:transparent;
+}
+.footer-social-links{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:14px;
+}
+.footer-social-links a{
+  display:grid;
+  place-items:center;
+  width:44px;
+  height:44px;
+  border-radius:15px;
+  color:#fff;
+  box-shadow:0 7px 16px rgba(20,33,61,.14);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.footer-social-links a:hover{transform:translateY(-3px);box-shadow:0 10px 20px rgba(20,33,61,.2)}
+.footer-social-links svg{width:23px;height:23px;display:block}
+.footer-social-links .social-facebook{background:#1877f2}
+.footer-social-links .social-instagram{background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045)}
+.footer-social-links .social-tiktok{background:#111}
+@media(max-width:640px){.footer-social-strip{padding:18px 14px 20px}.footer-social-links{gap:12px}.footer-social-links a{width:42px;height:42px;border-radius:14px}}

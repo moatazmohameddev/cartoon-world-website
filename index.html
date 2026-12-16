@@ -18,7 +18,7 @@
   <title>Cartoon World | عالم الكرتون</title><link rel="icon" href="assets/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Nunito:wght@400;600;700;800;900;1000&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=windows-coming-soon1">
+  <link rel="stylesheet" href="styles.css?v=social-footer-icons1">
   <script>
     if ("scrollRestoration" in history) history.scrollRestoration = "manual";
     window.addEventListener("pageshow", () => window.scrollTo(0, 0));
@@ -45,6 +45,20 @@
       <span class="coming-soon-kicker" data-i18n="comingSoonKicker">قريبًا على Windows</span>
       <h2 id="comingSoonTitle" data-i18n="comingSoonTitle">عالم الكرتون… على جهازك!</h2>
       <p id="comingSoonText" data-i18n="comingSoonText">نعمل حاليًا على تطوير تطبيق Windows، وسيكون متاحًا قريبًا. استعد لتجربة ممتعة على شاشة أكبر!</p>
+      <div class="coming-social" id="comingSocial" aria-label="Cartoon World social media">
+        <p data-i18n="followUs">تابعنا لمعرفة كل جديد</p>
+        <div class="coming-social-links">
+          <a class="social-facebook" href="https://www.facebook.com/profile.php?id=61597462680807&sk" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8h3.4Z" fill="currentColor"/></svg>
+          </a>
+          <a class="social-instagram" href="https://www.instagram.com/cartooon.wooorld?jplx=Z21yazh3MTc4Y3Rn&utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.7" r="1.2" fill="currentColor"/></svg>
+          </a>
+          <a class="social-tiktok" href="https://www.tiktok.com/@cartooon.wooorld?_r=1&_t=ZS-9CH0cjaZMRh" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.3 2.2 1.5 3.5 3.4 3.7v3.1a8 8 0 0 1-3.4-1v6.7a5.8 5.8 0 1 1-5.8-5.8c.4 0 .8 0 1.1.1v3.2a2.7 2.7 0 1 0 1.5 2.5V3h3.2Z" fill="currentColor"/></svg>
+          </a>
+        </div>
+      </div>
       <span class="coming-soon-decoration" aria-hidden="true">✦</span>
       <button class="coming-soon-ok" id="comingSoonOk" type="button" data-i18n="comingSoonOk">رائع، في الانتظار!</button>
     </section>
@@ -55,7 +69,7 @@
         <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="eyebrow">كل حكاية تبدأ من هنا</span></div>
         <h1 data-i18n-html="heroTitle">عالم الكرتون<br><em>في انتظارك!</em></h1>
         <p class="hero-lead" data-i18n="heroText">ادخل عالم مليان شخصيات وحكايات ومغامرات. اكتشف حلقاتك المفضلة واستمتع بتجربة مشاهدة مليانة ألوان ومرح.</p>
-        <div class="hero-buttons"><a class="btn btn-primary" href="#watch"><span data-i18n="heroButton">اكتشف عالم الكرتون</span></a><a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=com.cartoon.world.cartoon_world" target="_blank" rel="noopener noreferrer" aria-label="Google Play"><span data-i18n="heroSecondary">Google Play</span><svg class="google-play-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D6FF" d="M3.5 2.8c-.3.3-.5.8-.5 1.4v15.6c0 .6.2 1.1.5 1.4L12.2 12z"/><path fill="#00C853" d="M3.5 2.8 14.1 9l-1.9 3L3.5 2.8z"/><path fill="#FFCA28" d="m14.1 9 6.1 3.5c.9.5.9 1.5 0 2L14.1 18l-1.9-3z"/><path fill="#F44336" d="m3.5 21.2 10.6-6.2-1.9-3z"/></svg></a><button class="btn btn-ghost windows-download-btn" id="windowsDownloadBtn" type="button" aria-haspopup="dialog" aria-controls="windowsComingSoon"><span data-i18n="windowsButton">Windows</span><svg class="windows-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5.1 10.7 3.9V11H2V5.1Zm10.1-1.4L22 2v9h-9.9V3.7ZM2 12.8h8.7v7.1L2 18.7v-5.9Zm10.1 0H22v9l-9.9-1.7v-7.3Z" fill="currentColor"/></svg></button></div>
+        <div class="hero-buttons"><a class="btn btn-primary" href="#watch"><span data-i18n="heroButton">اكتشف عالم الكرتون</span></a><button class="btn btn-ghost google-play-download-btn" id="googlePlayDownloadBtn" type="button" aria-haspopup="dialog" aria-controls="windowsComingSoon"><span data-i18n="heroSecondary">Google Play</span><svg class="google-play-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D6FF" d="M3.5 2.8c-.3.3-.5.8-.5 1.4v15.6c0 .6.2 1.1.5 1.4L12.2 12z"/><path fill="#00C853" d="M3.5 2.8 14.1 9l-1.9 3L3.5 2.8z"/><path fill="#FFCA28" d="m14.1 9 6.1 3.5c.9.5.9 1.5 0 2L14.1 18l-1.9-3z"/><path fill="#F44336" d="m3.5 21.2 10.6-6.2-1.9-3z"/></svg></button><button class="btn btn-ghost windows-download-btn" id="windowsDownloadBtn" type="button" aria-haspopup="dialog" aria-controls="windowsComingSoon"><span data-i18n="windowsButton">Windows</span><svg class="windows-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5.1 10.7 3.9V11H2V5.1Zm10.1-1.4L22 2v9h-9.9V3.7ZM2 12.8h8.7v7.1L2 18.7v-5.9Zm10.1 0H22v9l-9.9-1.7v-7.3Z" fill="currentColor"/></svg></button></div>
         <div class="hero-proof"><div class="avatar-stack"><span><img src="https://img.youtube.com/vi/IE6vqzuwQjw/maxresdefault.jpg" alt="Cartoon character thumbnail" loading="lazy"></span><span><img src="https://img.youtube.com/vi/dJu9dO0Zo3Q/maxresdefault.jpg" alt="Cartoon character thumbnail" loading="lazy"></span><span><img src="https://img.youtube.com/vi/jVYL3c0jhpM/maxresdefault.jpg" alt="Cartoon character thumbnail" loading="lazy"></span><span><img src="https://img.youtube.com/vi/tN6dZoQkqmw/maxresdefault.jpg" alt="Cartoon character thumbnail" loading="lazy"></span></div><div><strong data-i18n="heroProofStrong">حكايات لكل الأوقات</strong><small data-i18n="heroProofSmall">اختار مغامرتك القادمة</small></div><div class="proof-star">✦</div></div>
       </div>
       <div class="hero-art">
@@ -151,6 +165,19 @@
       
     </section>
   </main>
+  <section class="footer-social-strip" aria-label="Cartoon World social media">
+    <div class="footer-social-links">
+      <a class="social-facebook" href="https://www.facebook.com/profile.php?id=61597462680807&sk" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8h3.4Z" fill="currentColor"/></svg>
+      </a>
+      <a class="social-instagram" href="https://www.instagram.com/cartooon.wooorld?jplx=Z21yazh3MTc4Y3Rn&utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.7" r="1.2" fill="currentColor"/></svg>
+      </a>
+      <a class="social-tiktok" href="https://www.tiktok.com/@cartooon.wooorld?_r=1&_t=ZS-9CH0cjaZMRh" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.3 2.2 1.5 3.5 3.4 3.7v3.1a8 8 0 0 1-3.4-1v6.7a5.8 5.8 0 1 1-5.8-5.8c.4 0 .8 0 1.1.1v3.2a2.7 2.7 0 1 0 1.5 2.5V3h3.2Z" fill="currentColor"/></svg>
+      </a>
+    </div>
+  </section>
   <footer class="site-footer"><div class="footer-bottom"><span>© <span id="year"></span> Cartoon World. <span data-i18n="rights">جميع الحقوق محفوظة.</span></span><span data-i18n="footerMade">صُنع بحب لعشاق الحكايات ✦</span><a href="https://www.moatazmohamed.com" target="_blank" rel="noopener">MOATAZ MOHAMED</a></div></footer>
   <script src="script.js?v=windows-coming-soon1"></script>
   <script>
