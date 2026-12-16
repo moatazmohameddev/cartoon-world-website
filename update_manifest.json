@@ -4,7 +4,7 @@
   "latestBuild": 5,
   "minimumSupportedVersion": "1.0.0",
   "minimumSupportedBuild": 1,
-  "forceUpdate": true,
+  "forceUpdate": false,
   "androidUrl": "https://play.google.com/store/apps/details?id=com.cartoon.world.cartoon_world",
   "windowsUrl": "https://github.com/moatazmohameddev/cartoon-world-website/releases/download/v1.0.0/CartoonWorld.exe",
   "title": "يتوفر تحديث جديد",
