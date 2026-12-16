@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "latestVersion": "1.0.0",
+  "latestBuild": 5,
+  "minimumSupportedVersion": "1.0.0",
+  "minimumSupportedBuild": 1,
+  "forceUpdate": false,
+  "androidUrl": "https://play.google.com/store/apps/details?id=com.cartoon.world.cartoon_world",
+  "windowsUrl": "https://github.com/moatazmohameddev/cartoon-world-website/releases/download/v1.0.0/CartoonWorld-Setup",
+  "title": "يتوفر تحديث جديد",
+  "message": "يتوفر إصدار جديد من عالم الكرتون. حدّث التطبيق للاستمتاع بآخر التحسينات."
+}
