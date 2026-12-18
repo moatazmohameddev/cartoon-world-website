@@ -37,7 +37,6 @@ function updateComingSoonCopy(){
 }
 function openComingSoon(type,trigger){activeComingSoonType=type;updateComingSoonCopy();windowsComingSoon.classList.toggle("google-play-active",type==="googlePlay");windowsComingSoon.classList.add("is-open");windowsComingSoon.setAttribute("aria-hidden","false");document.body.classList.add("dialog-open");comingSoonOk?.focus();windowsComingSoon.dataset.returnFocus=trigger?.id||"";}
 function closeWindowsDialog(){windowsComingSoon?.classList.remove("is-open","google-play-active");windowsComingSoon?.setAttribute("aria-hidden","true");document.body.classList.remove("dialog-open");const trigger=activeComingSoonType==="googlePlay"?googlePlayDownloadBtn:windowsDownloadBtn;trigger?.focus();}
-windowsDownloadBtn?.addEventListener("click",()=>openComingSoon("windows",windowsDownloadBtn));
 googlePlayDownloadBtn?.addEventListener("click",()=>openComingSoon("googlePlay",googlePlayDownloadBtn));
 comingSoonClose?.addEventListener("click",closeWindowsDialog);
 comingSoonOk?.addEventListener("click",closeWindowsDialog);
